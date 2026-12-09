@@ -20,6 +20,7 @@ Live site: **https://e-choque.github.io**
 | Name, titles under the photo, links (ORCID, GitHub…) | `data/site.js` |
 | Photo | replace `images/photo.jpg` (square, about 800×800) |
 | CV PDF | replace `files/CV_Edison_Choque-Sanchez.pdf` (same name) |
+| Short bio and profile links that Google reads | `index.html` (keep it in line with the About text) |
 
 **To upload a file** (new CV, photo): open the folder → **Add file → Upload files** → drag the file in → **Commit changes**.
 

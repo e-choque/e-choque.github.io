@@ -9,6 +9,36 @@
 <meta property="og:description" content="Research, publications, teaching and code.">
 <meta property="og:image" content="images/photo.jpg">
 <meta property="og:type" content="website">
+<!-- Google Search Console: proves to Google that this site is mine. Do not delete. -->
+<meta name="google-site-verification" content="kgEduMoRxYxO7iKRIvnM-qtoRiuhqvtVKiAa9n1C1vY" />
+
+<!-- Profile data for search engines (visitors do not see it).
+     "sameAs" tells Google that these profiles and this site are the same person. -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfilePage",
+  "url": "https://e-choque.github.io/",
+  "mainEntity": {
+    "@type": "Person",
+    "name": "Edison Choque-Sanchez",
+    "alternateName": "Edison Choque Sánchez",
+    "url": "https://e-choque.github.io/",
+    "image": "https://e-choque.github.io/images/photo.jpg",
+    "jobTitle": "Economist",
+    "description": "Applied microeconomist working on urban economics, labor economics, impact evaluation and quantitative methods.",
+    "alumniOf": [
+      { "@type": "CollegeOrUniversity", "name": "Universidad Alberto Hurtado" },
+      { "@type": "CollegeOrUniversity", "name": "Universidad Mayor de San Andrés" }
+    ],
+    "sameAs": [
+      "https://www.linkedin.com/in/edisonchoque/",
+      "https://orcid.org/0000-0002-9737-3967",
+      "https://github.com/e-choque"
+    ]
+  }
+}
+</script>
 <link rel="icon" href="images/photo.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -27,7 +57,20 @@
   </div>
 </header>
 
-<main id="app" class="wrap" aria-live="polite"></main>
+<main id="app" class="wrap" aria-live="polite">
+  <!-- Short bio for search engines and browsers without JavaScript.
+       Visitors do not see it: the line after it hides it, and assets/app.js
+       then replaces it with the real page. If you change the About text in
+       content/en/home.md, change it here too. -->
+  <div id="plain-bio" class="prose">
+    <h1 class="page-title">Edison Choque-Sanchez</h1>
+    <p>Economist · Consultant, World Bank · La Paz, Bolivia</p>
+    <p>I am an applied microeconomist working on urban economics, labor economics, impact evaluation and quantitative methods. My main interests are urban markets, transport, crime, causal inference, and spatial analysis. I currently work as a consultant economist at the World Bank.</p>
+    <p>I hold a Master in Economics from Universidad Alberto Hurtado in Santiago, Chile (Magna Cum Laude), and a B.A. in Economics from Universidad Mayor de San Andrés (La Paz, Bolivia).</p>
+    <p><a href="files/CV_Edison_Choque-Sanchez.pdf">CV</a> · <a href="https://orcid.org/0000-0002-9737-3967">ORCID</a> · <a href="https://github.com/e-choque">GitHub</a> · <a href="https://www.linkedin.com/in/edisonchoque/">LinkedIn</a></p>
+  </div>
+  <script>document.getElementById("plain-bio").hidden = true;</script>
+</main>
 
 <footer class="footer" id="footer"></footer>
 

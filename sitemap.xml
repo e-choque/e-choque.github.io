@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Addresses for Google to read: the site (English) and its Spanish version.
+     Research, Teaching and Code are not listed because Google ignores
+     everything after the # in an address. -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://e-choque.github.io/</loc></url>
+  <url><loc>https://e-choque.github.io/?lang=es</loc></url>
+</urlset>

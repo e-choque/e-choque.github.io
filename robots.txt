@@ -1,0 +1,5 @@
+# All search engines may read the whole site.
+User-agent: *
+Allow: /
+
+Sitemap: https://e-choque.github.io/sitemap.xml
